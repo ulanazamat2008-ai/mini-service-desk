@@ -1,0 +1,16 @@
+# Локальные настройки с паролем от базы — не публикуем
+config/config.local.php
+
+# Загруженные фото и сохранённые письма (оставляем только служебные файлы)
+uploads/*
+!uploads/.htaccess
+!uploads/README.txt
+mails/*
+!mails/.htaccess
+!mails/README.txt
+
+# Системное
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
